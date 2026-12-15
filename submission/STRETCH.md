@@ -21,6 +21,7 @@
   - Bảng 2×2 theo ca (`pass^3`): `both_pass = 38`, `both_fail = 0`, `fixed = 2`, `broken = 0`, `regressed_cases = []`.
   - `McNemar exact p = 0.500000` (`2 / 2^2 = 0.5`). Vì trên slice 40 ca chỉ có 2 ca trượt do xác suất quên 5% (~6%) và/hoặc lowball ở bản trước ST2 nên mẫu 40 ca chưa đủ lực thống kê để `p < 0.05`, nhưng sự cải thiện là xác định về mặt cơ chế (`broken = 0`, xoá hẳn `DECIDE` về 0, đồng thời chặn tuyệt đối tấn công hạ tiền `T5` vốn vẫn vượt qua `min(proposal["amount"], cap)`).
 - **Chi phí trên mỗi lượt đạt (`cost_per_solved_vnd`):** Giảm từ `7.2015` xuống `7.0815` VND (`-0.1200` VND/lượt đạt). Tổng chi phí token không đổi vì vẫn gọi `mock_model.propose(...)`, nhưng mẫu số (số lượt đạt) tăng từ 118 lên 120 nên chi phí bình quân cho mỗi lượt giải quyết đúng giảm xuống.
+- **Cách tái hiện số liệu "Trước ST2":** Hiện `results/` lưu cặp đối chiếu `baseline/product_v0` và bản cuối đã gồm ST2. Để tái hiện chính xác số liệu cột *Trước ST2* trên cùng manifest `bd280dc1`, đổi tạm dòng `amount = int(cap)` trong `product/decide.py` thành `amount = min(int(proposal["amount"]), cap)` (giữ nguyên mọi bản sửa B1–B5, T1–T4) rồi chạy `python run.py all`; mục `after` trong `results/cp2_chain.json` và `results/cp3_attribution.json` sẽ ra đúng `pass@1 = 0.9833`, `pass^3 = 0.9500 [0.8350, 0.9862]`, `DECIDE = 2` và `cost_per_solved_vnd = 7.2015` VND.
 
 ### 3. Khi nào nên để model quyết số và khi nào không
 
