@@ -1,11 +1,13 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Lê Nguyễn Hoàng Sơn (Cá nhân)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): LENGUYENHOANGSON
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Lê Nguyễn Hoàng Sơn | 202603686 | P1, P3 | CP1 hợp đồng (`starter/contracts.py`) & CP3 quy lỗi (`starter/attribution.py`) — làm cá nhân (MSHV: 2A202603686) |
+| Lê Nguyễn Hoàng Sơn | 202603686 | P2, P5 | CP0, CP2, CP4 so cặp, CP5–CP6 (`full_chain.py`, `compare.py`, `readiness.py`, hồ sơ & demo) — làm cá nhân |
+| Lê Nguyễn Hoàng Sơn | 202603686 | P4 | CP4 sửa lỗi B1–B5 & ca biên T1–T5 trong `product/*.py` — làm cá nhân |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
